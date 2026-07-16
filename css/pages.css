@@ -1,0 +1,89 @@
+/* ============================================================
+   Page Layout & Page-specific Styles
+   ============================================================ */
+
+/* ---------- App 外壳 ---------- */
+.app-container {
+  position: relative;
+  z-index: 1;
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: rgba(254,254,250,0.85);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* ---------- 页面切换 ---------- */
+.page {
+  display: none;
+  padding: 24px 20px 40px;
+  animation: pageIn 0.4s ease-out;
+}
+.page.active {
+  display: block;
+}
+
+@keyframes pageIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- 导航页 Splash Hero ---------- */
+.splash-hero {
+  text-align: center;
+  padding: 40px 0 20px;
+  position: relative;
+}
+
+/* 印章 Logo */
+.seal-mark {
+  display: inline-block;
+  width: 90px;
+  height: 90px;
+  border: 3px solid var(--cinnabar);
+  border-radius: 12px;
+  color: var(--cinnabar);
+  font-family: var(--font-song);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  padding: 14px 10px;
+  letter-spacing: 0.12em;
+  transform: rotate(-3deg);
+  position: relative;
+}
+.seal-mark::after {
+  content: '';
+  position: absolute;
+  inset: 6px;
+  border: 1px solid rgba(192,64,64,0.3);
+  border-radius: 8px;
+}
+
+.splash-hero h1 {
+  font-family: var(--font-song);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--ink-black);
+  margin-top: 20px;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+}
+.splash-hero .subtitle {
+  font-family: var(--font-en);
+  font-size: 0.9rem;
+  color: var(--ink-light);
+  font-style: italic;
+  margin-top: 4px;
+  letter-spacing: 0.04em;
+}
+
+/* 水墨装饰线 */
+.ink-line {
+  width: 60px;
+  height: 2px;
+  margin: 16px auto;
+  background: linear-gradient(to right, transparent, var(--amber-tea), transparent);
+  border-radius: 1px;
+}

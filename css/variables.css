@@ -1,0 +1,51 @@
+/* ============================================================
+   CSS Custom Properties — 配色体系
+   ============================================================ */
+:root {
+  /* === 主色 === */
+  --tea-brown:       #8B6914;
+  --tea-brown-light: #A6842B;
+  --tea-brown-dark:  #6B4F0E;
+
+  /* === 辅助色 === */
+  --bamboo-green:    #7BA05B;
+  --bamboo-light:    #9DBF7B;
+  --bamboo-dark:     #5A7D3E;
+
+  /* === 中性色 === */
+  --paper-white:     #F5F0E8;
+  --paper-cream:     #EDE5D6;
+  --ink-black:       #2C2C2C;
+  --ink-gray:        #5A5A5A;
+  --ink-light:       #8A8A8A;
+
+  /* === 点缀色 === */
+  --amber-tea:       #D4A76A;
+  --amber-light:     #E8C88A;
+  --porcelain:       #FEFEFA;
+  --cinnabar:        #C04040;
+  --cinnabar-light:  #D46060;
+  --gold-accent:     #C9A84C;
+
+  /* === 半透明 === */
+  --mist:            rgba(245,240,232,0.7);
+
+  /* === 阴影 === */
+  --shadow-sm:       0 2px 8px rgba(44,44,44,0.08);
+  --shadow-md:       0 4px 20px rgba(44,44,44,0.12);
+  --shadow-lg:       0 8px 40px rgba(44,44,44,0.16);
+
+  /* === 圆角 === */
+  --radius-sm:       8px;
+  --radius-md:       16px;
+  --radius-lg:       24px;
+
+  /* === 字体 === */
+  --font-song:       'Noto Serif SC', 'STSong', 'SimSun', 'Songti SC', serif;
+  --font-hei:        'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif;
+  --font-en:         'Playfair Display', 'Georgia', 'Times New Roman', serif;
+  --font-ui:         'Inter', 'SF Pro Display', -apple-system, sans-serif;
+
+  /* === 动效 === */
+  --transition:      0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}

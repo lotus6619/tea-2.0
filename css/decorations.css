@@ -1,0 +1,114 @@
+/* ============================================================
+   Decorative Background Elements — 竹 / 山 / 雾 / 茶
+   ============================================================ */
+
+.bg-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+/* 远山 */
+.mountain {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 35vh;
+  background:
+    linear-gradient(178deg, transparent 40%, rgba(123,160,91,0.06) 41%, rgba(123,160,91,0.06) 42%, transparent 43%),
+    linear-gradient(176deg, transparent 55%, rgba(123,160,91,0.10) 56%, rgba(123,160,91,0.10) 57%, transparent 58%),
+    linear-gradient(177deg, transparent 65%, rgba(123,160,91,0.08) 66%, rgba(123,160,91,0.08) 67%, transparent 68%),
+    linear-gradient(175deg, transparent 70%, rgba(123,160,91,0.04) 71%, rgba(123,160,91,0.04) 72%, transparent 73%);
+}
+
+/* 云雾 */
+.mist {
+  position: absolute;
+  bottom: 20vh;
+  width: 120%;
+  height: 12vh;
+  left: -10%;
+  background:
+    radial-gradient(ellipse at 30% 50%, rgba(245,240,232,0.9) 0%, transparent 60%),
+    radial-gradient(ellipse at 70% 40%, rgba(245,240,232,0.7) 0%, transparent 55%);
+  animation: mistDrift 20s ease-in-out infinite;
+}
+
+@keyframes mistDrift {
+  0%, 100% { transform: translateX(0); }
+  33%      { transform: translateX(3%); }
+  66%      { transform: translateX(-2%); }
+}
+
+/* 竹子装饰 */
+.bamboo-left,
+.bamboo-right {
+  position: absolute;
+  bottom: 0;
+  width: 60px;
+  height: 70vh;
+  opacity: 0.12;
+  background: linear-gradient(to top,
+    var(--bamboo-green) 0%, transparent 5%,
+    var(--bamboo-green) 8%, transparent 13%,
+    var(--bamboo-green) 18%, transparent 22%,
+    var(--bamboo-green) 30%, transparent 33%,
+    var(--bamboo-green) 42%, transparent 46%,
+    var(--bamboo-green) 55%, transparent 58%,
+    var(--bamboo-green) 68%, transparent 71%,
+    var(--bamboo-green) 82%, transparent 85%,
+    var(--bamboo-green) 92%, transparent
+  );
+}
+.bamboo-left  { left: 2vw; }
+.bamboo-right { right: 2vw; }
+
+/* 竹叶点缀 */
+.bamboo-left::after,
+.bamboo-right::after {
+  content: '';
+  position: absolute;
+  top: 10%;
+  width: 30px;
+  height: 8px;
+  background: var(--bamboo-green);
+  border-radius: 0 80% 0 80%;
+  transform: rotate(-30deg);
+  opacity: 0.7;
+}
+.bamboo-left::before,
+.bamboo-right::before {
+  content: '';
+  position: absolute;
+  top: 22%;
+  width: 24px;
+  height: 7px;
+  background: var(--bamboo-green);
+  border-radius: 80% 0 80% 0;
+  transform: rotate(25deg);
+  opacity: 0.6;
+}
+.bamboo-right::after  { top: 35%; transform: rotate(35deg); }
+.bamboo-right::before { top: 48%; transform: rotate(-20deg); width: 28px; }
+
+/* 飘落茶叶 */
+.tea-leaf {
+  position: absolute;
+  width: 16px;
+  height: 8px;
+  background: var(--bamboo-green);
+  border-radius: 0 80% 0 80%;
+  opacity: 0.08;
+  animation: leafFloat 14s ease-in-out infinite;
+}
+.tea-leaf:nth-child(1) { left: 15%; top: 30%; animation-delay: 0s; }
+.tea-leaf:nth-child(2) { left: 65%; top: 45%; animation-delay: 3s; width: 12px; }
+.tea-leaf:nth-child(3) { left: 80%; top: 25%; animation-delay: 7s; width: 14px; }
+.tea-leaf:nth-child(4) { left: 30%; top: 55%; animation-delay: 10s; width: 18px; }
+
+@keyframes leafFloat {
+  0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.06; }
+  50%      { transform: translateY(-40px) rotate(15deg); opacity: 0.12; }
+}

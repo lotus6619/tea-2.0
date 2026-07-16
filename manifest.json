@@ -1,0 +1,21 @@
+{
+  "name": "中国茶全球表达工具包",
+  "short_name": "茶翻译",
+  "description": "AI-powered Chinese Tea Universal Translator — 拍一杯茶，让世界说得清、喝得懂、传得开",
+  "start_url": "/tea-demo/",
+  "display": "standalone",
+  "background_color": "#F5F0E8",
+  "theme_color": "#8B6914",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "tieguanyin",
+    "name": "铁观音",
+    "nameEn": "Tieguanyin · Iron Goddess of Mercy",
+    "category": "青茶（乌龙茶）",
+    "origin": "福建安溪",
+    "craft": "半发酵 · 国家级非遗技艺",
+    "flavorTags": ["兰花香", "观音韵", "回甘强", "矿物感"],
+    "flavorProfile": {
+      "花香": 4, "果香": 2, "焙火": 3,
+      "鲜爽": 4, "甘甜": 4, "醇厚": 3
+    },
+    "brewGuide": {
+      "waterTemp": "95°C",
+      "ratio": "1 : 20",
+      "firstSteep": "10 秒出汤",
+      "maxSteeps": "7 次以上",
+      "vessel": "盖碗 / 紫砂壶"
+    },
+    "translations": {
+      "us": "Floral like a Napa Valley Sauvignon Blanc, with the mineral complexity of a Chablis. A lingering natural sweetness with zero bitterness.",
+      "jp": "玉露のような旨みに、蘭の花のような清らかな香りが重なる。余韻は長く、甘みが続く。",
+      "fr": "Un blanc de Bourgogne floral, avec une finale minérale. La douceur persiste en bouche.",
+      "uk": "Like a delicate Darjeeling first flush — floral, bright, with a honeyed finish reminiscent of a Highland single malt.",
+      "ae": "A refined depth like aged cardamom, with jasmine-like floral notes and a honey-smooth aftertaste."
+    }
+  },
+  {
+    "id": "dahongpao",
+    "name": "大红袍",
+    "nameEn": "Da Hong Pao · Big Red Robe",
+    "category": "青茶（乌龙茶）",
+    "origin": "福建武夷山",
+    "craft": "岩茶 · 炭焙工艺",
+    "flavorTags": ["岩骨花香", "炭焙焦糖香", "岩韵", "厚重感"],
+    "flavorProfile": {
+      "花香": 3, "果香": 3, "焙火": 5,
+      "鲜爽": 2, "甘甜": 3, "醇厚": 5
+    },
+    "brewGuide": {
+      "waterTemp": "100°C",
+      "ratio": "1 : 15",
+      "firstSteep": "即冲即出",
+      "maxSteeps": "10 次以上",
+      "vessel": "紫砂壶 / 盖碗"
+    },
+    "translations": {
+      "us": "Bold and roasted like a dark-roast single-origin coffee, with smoky caramel notes and the mineral backbone of an Islay Scotch.",
+      "jp": "力強い焙煎香と岩のミネラル感。スコッチウイスキーのピート香を思わせる深い余韻。",
+      "fr": "Torréfié et fumé comme un grand cru de Bourgogne, avec une finale minérale persistante.",
+      "uk": "The Lapsang Souchong of oolongs — deeply roasted, smoky, with a whisky-like warmth and lasting mineral finish.",
+      "ae": "Like dark-roasted Arabic coffee with cardamom — bold, smoky, and deeply satisfying."
+    }
+  },
+  {
+    "id": "longjing",
+    "name": "龙井",
+    "nameEn": "Longjing · Dragon Well",
+    "category": "绿茶",
+    "origin": "浙江杭州",
+    "craft": "炒青 · 国家级非遗技艺",
+    "flavorTags": ["豆花香", "栗香", "鲜爽甘醇", "嫩香"],
+    "flavorProfile": {
+      "花香": 3, "果香": 1, "焙火": 1,
+      "鲜爽": 5, "甘甜": 5, "醇厚": 2
+    },
+    "brewGuide": {
+      "waterTemp": "80°C",
+      "ratio": "1 : 50",
+      "firstSteep": "2 分钟",
+      "maxSteeps": "3 次",
+      "vessel": "玻璃杯 / 盖碗"
+    },
+    "translations": {
+      "us": "Delicate and vegetal like a Japanese Sencha, with chestnut sweetness and a clean, crisp finish reminiscent of a light white wine.",
+      "jp": "煎茶のようなすっきりとした青のり香に、栗のような甘み。後味は澄み切って清らか。",
+      "fr": "Végétal et délicat comme un thé vert japonais de qualité, avec une douceur de châtaigne et une finale nette.",
+      "uk": "Fresh as an English summer garden — grassy, chestnut-sweet, with the clean finish of a fine green tea.",
+      "ae": "Light and refreshing as a mountain breeze, with a subtle nutty sweetness and crystal-clear aftertaste."
+    }
+  },
+  {
+    "id": "biluochun",
+    "name": "碧螺春",
+    "nameEn": "Biluochun · Green Snail Spring",
+    "category": "绿茶",
+    "origin": "江苏苏州",
+    "craft": "炒青 · 国家级非遗技艺",
+    "flavorTags": ["花果香", "毫香", "鲜甜", "嫩滑"],
+    "flavorProfile": {
+      "花香": 5, "果香": 4, "焙火": 0,
+      "鲜爽": 5, "甘甜": 4, "醇厚": 1
+    },
+    "brewGuide": {
+      "waterTemp": "75°C",
+      "ratio": "1 : 50",
+      "firstSteep": "1-2 分钟",
+      "maxSteeps": "3 次",
+      "vessel": "玻璃杯"
+    },
+    "translations": {
+      "us": "Intensely aromatic like a Gewürztraminer, with white peach and apricot notes. Silky smooth with zero astringency.",
+      "jp": "白桃やアプリコットを思わせる華やかな香り。口当たりは絹のように滑らか。",
+      "fr": "Un bouquet aromatique rappelant un Gewürztraminer, avec des notes de pêche blanche. Texture soyeuse en bouche.",
+      "uk": "As fragrant as an English rose garden — peachy, floral, with a velvet smoothness that coats the palate.",
+      "ae": "Delicate as rose water, with honeyed fruit notes and a silky texture that glides across the tongue."
+    }
+  },
+  {
+    "id": "puer",
+    "name": "普洱（熟茶）",
+    "nameEn": "Pu'er · Aged Fermented Tea",
+    "category": "黑茶",
+    "origin": "云南西双版纳",
+    "craft": "后发酵 · 陈化工艺",
+    "flavorTags": ["陈香", "木香", "甘滑", "醇厚"],
+    "flavorProfile": {
+      "花香": 0, "果香": 1, "焙火": 0,
+      "鲜爽": 1, "甘甜": 4, "醇厚": 5
+    },
+    "brewGuide": {
+      "waterTemp": "100°C",
+      "ratio": "1 : 20",
+      "firstSteep": "即冲即出（洗茶后）",
+      "maxSteeps": "15 次以上",
+      "vessel": "紫砂壶 / 盖碗"
+    },
+    "translations": {
+      "us": "Earthy and smooth like a well-aged Bordeaux, with leather and cedar notes. Deep, comforting, with a natural sweetness that unfolds.",
+      "jp": "熟成したボルドーワインのような土の香りとレザーのニュアンス。深く心地よい甘みが広がる。",
+      "fr": "Terreux et velouté comme un vieux Bordeaux, avec des notes de cuir et de cèdre. Une douceur naturelle qui se déploie lentement.",
+      "uk": "Like a well-aged single malt — earthy, leathery, with a mellow sweetness that lingers. The Islay of teas.",
+      "ae": "Rich as aged dates, with woody depth and a smooth, comforting warmth like traditional Arabic hospitality."
+    }
+  },
+  {
+    "id": "baihaoyinzhen",
+    "name": "白毫银针",
+    "nameEn": "Baihao Yinzhen · Silver Needle",
+    "category": "白茶",
+    "origin": "福建福鼎",
+    "craft": "萎凋 · 自然干燥",
+    "flavorTags": ["毫香", "蜜韵", "清甜", "柔和"],
+    "flavorProfile": {
+      "花香": 3, "果香": 2, "焙火": 0,
+      "鲜爽": 4, "甘甜": 4, "醇厚": 1
+    },
+    "brewGuide": {
+      "waterTemp": "85°C",
+      "ratio": "1 : 30",
+      "firstSteep": "3 分钟",
+      "maxSteeps": "5 次",
+      "vessel": "玻璃杯 / 盖碗"
+    },
+    "translations": {
+      "us": "Subtle and elegant like a fine silver needle — honeydew sweetness, soft floral notes, with the delicacy of a light chamomile infusion.",
+      "jp": "高級シルバーニードルのように繊細で優雅。ハネデューの甘みと柔らかな花の香り。",
+      "fr": "Subtil et élégant — douceur de miel, notes florales délicates, avec la finesse d'une infusion de camomille.",
+      "uk": "As delicate as a summer meadow — honey-sweet, softly floral, with the gentle character of an afternoon tea.",
+      "ae": "Pure and gentle like morning dew — honeyed, softly floral, with a clean elegance that refreshes the soul."
+    }
+  }
+]
